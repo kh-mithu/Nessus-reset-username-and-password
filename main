@@ -1,0 +1,28 @@
+┌──(root㉿mdkhmithu)-[/opt/nessus]
+└─# ls                                                                                          
+bin  com  etc  lib  sbin  var
+
+┌──(root㉿mdkhmithu)-[/opt/nessus]
+└─# cd sbin                                                                                     
+
+┌──(root㉿mdkhmithu)-[/opt/nessus/sbin]
+└─# ./nessuscli lsuser                                                                          
+MDKHMTIHU
+
+┌──(root㉿mdkhmithu)-[/opt/nessus/sbin]
+└─# ./nessuscli chpasswd                                                                        
+Login to change: MDKHMITHU
+This user does not exist
+
+┌──(root㉿mdkhmithu)-[/opt/nessus/sbin]
+└─# ./nessuscli chpasswd                                                                        
+Login to change: MDKHMTIHU
+New password: 
+New password (again): 
+Cannot use the same password.
+
+┌──(root㉿mdkhmithu)-[/opt/nessus/sbin]
+└─#                        
+
+
+https://localhost:8834/
